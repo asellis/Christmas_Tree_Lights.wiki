@@ -25,6 +25,6 @@ One last note: while in the Arduino IDE check under tools->port.  The python cod
 # Python Program
 The file you will mostly run is LEDInterface.py.  It first reads from loadInfo.txt for the setup where you can specify the Arduino port and layers on the tree.  Commands can be added to this file including play which loads an event file from the main directory or demo which loads an event file from PremadeEvents folder.  The interface is still under development and features may change.
 
-Tree layers are made by inputting the beginning of each layer on the tree.  A layer is a complete wrapping around the tree.  Using layers is explained further in the Check out [Making Events](https://github.com/asellis/Christmas_Tree_Lights/wiki/Making-Events page.
+Tree layers are made by inputting the beginning of each layer on the tree.  A layer is a complete wrapping around the tree.  Using layers is explained further in the Check out [Making Events](https://github.com/asellis/Christmas_Tree_Lights/wiki/Making-Events) page.
 
 Check out [Making Events](https://github.com/asellis/Christmas_Tree_Lights/wiki/Making-Events) and [Patterns and Parrameters](https://github.com/asellis/Christmas_Tree_Lights/wiki/Patterns-and-Parameteters) for making event files.
